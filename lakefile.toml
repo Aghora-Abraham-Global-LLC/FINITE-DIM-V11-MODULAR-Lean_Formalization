@@ -1,0 +1,11 @@
+name = "FiniteDimV11"
+version = "1.0.0"
+defaultTargets = ["FiniteDimV11", "finite_dim_v11_audit"]
+
+[[lean_lib]]
+name = "FiniteDimV11"
+
+[[lean_exe]]
+name = "finite_dim_v11_audit"
+root = "FiniteDimV11Audit"
+supportInterpreter = true

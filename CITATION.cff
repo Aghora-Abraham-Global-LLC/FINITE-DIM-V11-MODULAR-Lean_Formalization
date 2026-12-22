@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "Finite-Dimensional Modular Theory V11.0 (v11.10-Lean-Ratified) - Lean 4.36.0 Archive"
+message: "Cite the accompanying live preprint (10.5281/zenodo.25458920) and companion software archive (10.5281/zenodo.25522442)."
+type: software
+version: "11.10.0"
+date-released: "2026-12-22"
+license: CC-BY-4.0
+authors:
+  - family-names: Ghulam-e-Shah-e-Unmani
+    given-names: Arya Arunachala Ananda
+    orcid: "https://orcid.org/0009-0004-5288-3949"
+    affiliation: "BhutaDamaraSena R&D Labs / Aghora Abraham Global LLC"

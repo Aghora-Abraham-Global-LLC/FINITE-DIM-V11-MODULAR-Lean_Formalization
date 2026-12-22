@@ -1,0 +1,660 @@
+{
+  "archive": "FiniteDimV11",
+  "edition": "v11.10-Lean-Ratified",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "preprint_doi": "10.5281/zenodo.25458920",
+  "preprint_status": "LIVE",
+  "software_doi": "10.5281/zenodo.25522442",
+  "lean_doi": null,
+  "theorem_count": 100,
+  "kernel_only": true,
+  "theorems": [
+    {
+      "name": "FiniteDimV11.fd_sq_nonneg",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.d106_pow106_exact",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.p106_decimal_and_hex_exact",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.p106_split_constant_exact",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.p106_coprime_first_15_primes",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.p106_small_residues",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.p106_minus_one_factorization",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.solinas_fold_106_exact",
+      "axioms": [
+        "propext"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.solinas_fold_106_bound",
+      "axioms": [
+        "propext"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.tomita_antiunitary_J_hs_norm",
+      "axioms": [
+        "propext"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.tomita_involution_J_sq",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.tomita_polar_factor_fixed_vs_bad",
+      "axioms": [
+        "propext"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.tomita_modular_group_law",
+      "axioms": [
+        "propext"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.holonomic_kms_kcg_028_enclosure",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.gksl_trace_preserving",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.gksl_gibbs_stationary",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.gksl_dual_unital",
+      "axioms": [
+        "propext"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.gksl_kms_detailed_balance",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.pn_40_tail_dim_exact",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.pn_55_tailtail_dim_exact",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.pn_50_memory_dim_exact",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.pn_spurious_inv_r_dim_wrong",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.qes_page_branch_turnaround",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.richardson_universal_quadratic",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.richardson_exact_cancellation",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.zne_all_seven_processors_exact",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.zne_dpi_numerators_exact",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.zne_half_even_rounding_exact",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.fawzi_renner_draft_factor2_counterexample",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.stinespring_v8_mean_and_compression",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.sznagy_v10_dims_mean_and_compression",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.symplectic_retraction_fixed_quartic",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.symplectic_retraction_draft_fails_at_1001_1000",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.qubit_depolarizing_kraus_complete",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.petz_hm_le_gm",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.petz_gm_le_wy",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.petz_wy_le_am",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.kmb_divided_diff_taylor_fix",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.ltcl_exact_rational_identities",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.petz_rts_1d_gaussian_equivalence",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.mars_edl_area_contraction_exact",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.lambda_v10_lyapunov_bound_exact",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.hellings_downs_endpoints_exact",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.mm_12_sectors_normalized",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.mm_12_sectors_alpha_mean_zero",
+      "axioms": [
+        "propext"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.mm_12_sectors_symmetric",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.mm_12_sectors_variance_enclosure",
+      "axioms": [
+        "propext"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.bona_masso_constant_gauge_speed",
+      "axioms": [
+        "propext"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.mps_tebd_scaling_exact",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.mps_n32_compression_ratio_bounds",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.whitney_a3_cusp_symmetry_and_mi",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.whitney_a3_discriminant_at_cusp",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.btz_exact_horizon_algebra",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.kerr_spin_9375_eta_extr_enclosure",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.sr87_geoid_resolution_enclosure",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.gordon_holevo_hom_gt_het_snr",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.w_inf_antisymmetry",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.w_inf_cartan_commute",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.w_inf_jacobi_universal",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.track_a_bms_ltcl_coupling_exact",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.string_criticality_exact",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.quintic_cy3_hodge_invariants",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.quintic_cy3_full_diamond_symmetries",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.dec_2x2_torus_d1_d0_zero",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.dec_hodge_star_signs_exact",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.mirzakhani_v21_string_vanishing",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.mirzakhani_v21_dilaton_matches_2v20",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.mirzakhani_w12_v11_ratio_exact",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.mirzakhani_v21_coefficients_cleared",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.kyp_p4_minors_positive",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.kyp_m2_minors_strict_neg_def",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.kyp_m4_entries_from_ap_c",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.kyp_m4_minors_strict_neg_def",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.cayley_kyp_diag_identity",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.cayley_kyp_rank4_instances",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.kyp_m2_strict_neg_def_all_vectors",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.burau_b4_braid_relations",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.burau_b4_char_poly_and_period_4",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.burau_b3_zeta3_braid_coxeter_squier",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.klein_quadric_null_twistor_concrete",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.klein_quadric_plucker_universal",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.anti_zeno_5state_omega_dfa_exact",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.sp4_universal_pythagorean_lift",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.pythagorean_sp4_ladder_exact",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.e22_periapsis_exact",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.moreau_lipschitz_universal",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.moreau_lipschitz_exact",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.track_d_gram_dct_trace_and_rank_nullity",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.track_d_qes_wedge_nesting_and_barriers",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.loewner_table_rows_strict_monotone",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.spde_v7_kunita_contraction_margin",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.gksl_dirichlet_nonneg",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.dec_2x2_torus_exact_coexact_orth",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.mirzakhani_v11_w12_string_vanishing",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.mm_12_sectors_expected_z_exact",
+      "axioms": [
+        "propext"
+      ],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.pines_harmonic_mode_count_exact",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.track_b_torus_l128_euler_zero",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.syk_parity_block_dims_exact",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.track_c_solinas_cross_prime_coprime",
+      "axioms": [],
+      "kernel_only": true
+    },
+    {
+      "name": "FiniteDimV11.track_d_screen_gsl_monotone",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "kernel_only": true
+    }
+  ],
+  "registry_seal_id": "SEAL_REG_TMD13_FINITE_DIM_V11_MODULAR_439AABD19ED7"
+}

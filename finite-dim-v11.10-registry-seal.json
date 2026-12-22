@@ -1,0 +1,32 @@
+{
+  "sealId": "SEAL_REG_TMD13_FINITE_DIM_V11_MODULAR_439AABD19ED7",
+  "paperId": "finite-dim-v11-modular",
+  "edition": "v11.10-Lean-Ratified",
+  "preprintDoi": "10.5281/zenodo.25458920",
+  "artifactFileName": "FINITE-DIM-V11-MODULAR-v11.10-LEAN-RATIFIED.tex",
+  "artifactSha256": "2b64fad576a09024fb2f7fad7c710da892d304a31b3df505adfa3474f14fd37c",
+  "token": "tmd13-ivc:cad096c4c7fa23d84a1eb7511b911d12ddab5e9a5898fe5095f1c818ede60583",
+  "chA_sha256": "94d6f53c4708fc0b2124014f3bede8d6a5ab71bb5b167b8b08c0ba6750be1e3c",
+  "h106": "0x0c5f6121c7053fabb7c2617c7d9",
+  "chB_f106": "0x3dc9439ad065a7b6adb8fdbbdc5",
+  "piDsa106": "0x0989301fbaf547d934bf66529d0",
+  "piKem106": "0x35ff9ae0ce6b2111546c5012f37",
+  "pi106": "0x033043a0e860a00a3ce90d8727b",
+  "witnessW106": "0x000000000000000544d44313357",
+  "manifestSha256": "d14c456a65ec0c98cb9a635742e06678eaf51efa6d8c3bd9bdb86552bf0e2c12",
+  "sealDigestSha256": "439aabd19ed794dfd11035eb41b97325bd341a4060af77a9af469f163a79dd73",
+  "sealEnvelope": {
+    "artifactSha256": "2b64fad576a09024fb2f7fad7c710da892d304a31b3df505adfa3474f14fd37c",
+    "authorOrcid": "0009-0004-5288-3949",
+    "directorate": "REGISTRY",
+    "edition": "v11.10-Lean-Ratified",
+    "manifestSchema": "BDS-TMD13-MANIFEST-V13.2",
+    "manifestSha256": "d14c456a65ec0c98cb9a635742e06678eaf51efa6d8c3bd9bdb86552bf0e2c12",
+    "paperId": "finite-dim-v11-modular",
+    "payloadSha256": "94d6f53c4708fc0b2124014f3bede8d6a5ab71bb5b167b8b08c0ba6750be1e3c",
+    "preprintDoi": "10.5281/zenodo.25458920",
+    "sealSchema": "BDS-TMD13-REGISTRY-SEAL-V13.5",
+    "title": "Finite-Dimensional Modular Theory V11.0: Celestial-Modular Bridges, Calabi-Yau DEC, Dual-Solinas D106, and Engelhardt-Unmani QES Synthesis",
+    "token": "tmd13-ivc:cad096c4c7fa23d84a1eb7511b911d12ddab5e9a5898fe5095f1c818ede60583"
+  }
+}

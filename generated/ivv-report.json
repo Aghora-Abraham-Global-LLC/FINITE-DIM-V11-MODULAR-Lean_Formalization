@@ -1,0 +1,26 @@
+{
+  "archive": "FiniteDimV11",
+  "edition": "v11.10-Lean-Ratified",
+  "preprint_doi": "10.5281/zenodo.25458920",
+  "preprint_status": "LIVE",
+  "tmd13_spec_doi": "10.5281/zenodo.25446698",
+  "software_doi": "10.5281/zenodo.25522442",
+  "lean_doi": null,
+  "audit_exe": "finite_dim_v11_audit",
+  "leanchecker_passed": true,
+  "theorem_count": 100,
+  "kernel_only": true,
+  "axiom_breakdown": {
+    "NONE": 48,
+    "propext": 10,
+    "propext,Quot.sound": 42
+  },
+  "audit_exe_stdout": [
+    "AUDIT PASS: 100 theorems in FiniteDimV11 (KERNEL_ONLY, 0 sorry, 0 Classical.choice)."
+  ],
+  "dual_anchor": {
+    "external": "SHA256SUMS",
+    "preprint_registry_seal": "finite-dim-v11.10-registry-seal.json"
+  },
+  "failure_count": 0
+}

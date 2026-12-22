@@ -1,0 +1,82 @@
+{
+  "title": "Finite-Dimensional Modular Theory V11.0 (v11.10-Lean-Ratified) - Lean 4.36.0 Formal Verification Archive",
+  "upload_type": "software",
+  "license": "cc-by-4.0",
+  "version": "11.10.0",
+  "creators": [
+    {
+      "name": "Ghulam-e-Shah-e-Unmani, Arya Arunachala Ananda",
+      "affiliation": "BhutaDamaraSena R&D Labs / Aghora Abraham Global LLC",
+      "orcid": "0009-0004-5288-3949"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25458920",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25522442",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25448229",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25492654",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25494586",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25446698",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25495659",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.23237005",
+      "relation": "continues",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25377586",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24496435",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "keywords": [
+    "Lean 4.36.0",
+    "KERNEL_ONLY",
+    "Finite-Dimensional Modular Theory",
+    "Tomita-Takesaki",
+    "Davies-GKSL",
+    "Dual-Solinas D106",
+    "Mirzakhani",
+    "KYP",
+    "Burau B4(i)",
+    "Burau B3(zeta_3)",
+    "w_{1+infty}",
+    "Calabi-Yau DEC",
+    "Marolf-Maxfield",
+    "Python's Lunch QES",
+    "LEAN-SCOPE-01"
+  ]
+}
